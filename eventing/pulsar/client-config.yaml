@@ -1,0 +1,11 @@
+pulsar:
+  broker_url: pulsar://pulsar-broker.pulsar.svc.cluster.local:6650
+  http_url: http://pulsar-broker.pulsar.svc.cluster.local:8080
+  tenant: billyronks
+  namespace: opensase-forms
+  producers:
+    - topic: persistent://billyronks/opensase-forms/command
+    - topic: persistent://billyronks/opensase-forms/event
+  consumers:
+    - topic: persistent://billyronks/opensase-forms/audit
+      subscription: opensase-forms-svc-sub
