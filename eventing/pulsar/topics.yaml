@@ -1,0 +1,11 @@
+tenant: billyronks
+namespace: opensase-forms
+topics:
+  - name: persistent://billyronks/opensase-forms/command
+    partitions: 6
+  - name: persistent://billyronks/opensase-forms/event
+    partitions: 6
+  - name: persistent://billyronks/opensase-forms/audit
+    partitions: 6
+  - name: persistent://billyronks/global/observability
+    partitions: 6
